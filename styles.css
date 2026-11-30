@@ -18,6 +18,20 @@
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 92px; }
     body { margin: 0; color: var(--ink); background: var(--white); font-family: var(--sans); font-size: 16px; line-height: 1.65; }
+    main { position: relative; }
+    main::before {
+      position: fixed;
+      z-index: 10;
+      right: 24px;
+      bottom: 24px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: url("assets/images/ssrf-logo.jpeg") center / contain no-repeat;
+      content: "";
+      opacity: .10;
+      pointer-events: none;
+    }
     a { color: inherit; }
     button, input, textarea { font: inherit; }
     button, a { -webkit-tap-highlight-color: transparent; }
@@ -267,9 +281,10 @@
     }
     @media (max-width: 760px) {
       html { scroll-padding-top: 70px; }
+      main::before { right: 16px; bottom: 16px; width: 78px; height: 78px; opacity: .09; }
       .wrap { width: min(100% - 36px, var(--content)); }
       .header-inner { min-height: 68px; }
-      .brand-mark { width: 38px; height: 38px; flex-basis: 38px; }
+      .brand-mark { width: 38px; height: 38px; flex-basis: 38px; font-size: 12px; }
       .brand-name { font-size: 12px; }
       .brand-sub { font-size: 12px; }
       .menu-toggle { display: grid; place-items: center; }
