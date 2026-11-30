@@ -29,7 +29,7 @@
       border-radius: 50%;
       background: url("assets/images/ssrf-logo.jpeg") center / contain no-repeat;
       content: "";
-      opacity: .10;
+      opacity: .25;
       pointer-events: none;
     }
     a { color: inherit; }
