@@ -164,12 +164,12 @@
     .aura-attendees li::before { position: absolute; left: 0; color: var(--gold); content: "+"; }
     .aura-speakers { margin-top: 48px; }
     .aura-speaker-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
-    .aura-speaker { min-height: 170px; padding: 21px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); }
-    .aura-speaker h4 { margin: 0 0 12px; color: var(--maroon); font-family: var(--serif); font-size: 17px; }
+    .aura-speaker { display: flex; min-height: 290px; flex-direction: column; padding: 21px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--white); }
+    .aura-speaker h4 { min-height: 2.5em; margin: 0 0 12px; color: var(--maroon); font-family: var(--serif); font-size: 17px; }
     .aura-speaker-listed-name { display: block; margin-top: 3px; color: var(--muted); font-family: var(--sans); font-size: 10px; font-weight: 400; }
     .aura-speaker p { margin: 0; color: #514c45; font-size: 13px; line-height: 1.55; }
-    .aura-speaker-affiliation { margin-bottom: 12px !important; color: var(--muted) !important; font-size: 11px !important; line-height: 1.45 !important; }
-    .aura-speaker-topic { padding: 11px 12px; border-left: 4px solid var(--gold); background: #f5ecb8; color: var(--ink) !important; font-weight: 700; box-shadow: inset 0 0 0 1px rgba(122,28,28,.08); }
+    .aura-speaker-affiliation { min-height: 96px; margin-bottom: 12px !important; color: var(--muted) !important; font-size: 11px !important; line-height: 1.45 !important; }
+    .aura-speaker-topic { min-height: 74px; margin-top: auto !important; padding: 11px 12px; border-left: 4px solid var(--gold); background: #f5ecb8; color: var(--ink) !important; font-weight: 700; box-shadow: inset 0 0 0 1px rgba(122,28,28,.08); }
     .aura-speaker-topic span { display: block; margin-bottom: 3px; color: var(--maroon); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
     .aura-speaker-link { display: inline-block; margin-top: 12px; color: var(--maroon); font-size: 12px; font-weight: 700; text-underline-offset: 3px; }
     .aura-speaker-link:hover, .aura-speaker-link:focus-visible { color: var(--maroon-deep); text-decoration-thickness: 2px; }
@@ -317,7 +317,7 @@
       .aura-meta { grid-template-columns: 1fr; }
       .aura-attendees ul { grid-template-columns: 1fr; }
       .aura-speaker-grid { grid-template-columns: repeat(2, 1fr); }
-      .aura-speaker { min-height: 155px; }
+      .aura-speaker { min-height: 270px; }
       .aura-callout { grid-template-columns: 1fr; padding: 21px; }
       .aura-form-frame { height: 760px; }
       .impact-grid { grid-template-columns: 1fr; }
@@ -347,6 +347,9 @@
       .page-directory-grid { grid-template-columns: 1fr; }
       .page-card { min-height: 0; }
       .aura-speaker-grid { grid-template-columns: 1fr; }
+      .aura-speaker { min-height: 0; }
+      .aura-speaker h4, .aura-speaker-affiliation { min-height: 0; }
+      .aura-speaker-topic { min-height: 0; margin-top: 0 !important; }
       .aura-payment div { grid-template-columns: 1fr; gap: 2px; }
       .inquiry-form { grid-template-columns: 1fr; }
       .field--wide, .form-note { grid-column: auto; }
